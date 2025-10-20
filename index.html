@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy Birthday, My Love 💖</title>
+<style>
+/* --- Background Image (Base64) --- */
+body {
+  margin:0;
+  padding:0;
+  font-family:"Poppins",sans-serif;
+  color:#5a3d55;
+  overflow-x:hidden;
+  position:relative;
+  background-image: url('https://images8.alphacoders.com/957/957299.jpg');
+  background-size: cover;
+  background-attachment: fixed;
+  background-position: center;
+}
+
+/* Glowing overlay */
+body::before {
+  content:"";
+  position:fixed;
+  inset:0;
+  background: rgba(255,235,245,0.7);
+  z-index:-1;
+  animation: glowOverlay 6s ease-in-out infinite alternate;
+}
+@keyframes glowOverlay{
+  0%{background: rgba(255,235,245,0.65);}
+  50%{background: rgba(255,225,240,0.8);}
+  100%{background: rgba(255,235,245,0.65);}
+}
+
+/* Floating hearts */
+.heart{
+  position:absolute;
+  bottom:-100px;
+  width:25px;
+  height:25px;
+  background-color: rgba(255,105,180,0.8);
+  transform: rotate(45deg);
+  animation: floatUp 8s infinite ease-in;
+}
+.heart::before, .heart::after{
+  content:"";
+  position:absolute;
+  width:25px;
+  height:25px;
+  border-radius:50%;
+  background-color: rgba(255,105,180,0.8);
+}
+.heart::before{ top:-12px; left:0; }
+.heart::after{ left:-12px; top:0; }
+@keyframes floatUp{
+  0%{ transform: translateY(0) rotate(45deg) scale(1); opacity:1;}
+  100%{ transform: translateY(-110vh) rotate(45deg) scale(1.5); opacity:0;}
+}
+
+/* Hero Section */
+.hero{
+  text-align:center;
+  padding:100px 20px;
+  position:relative;
+  overflow:hidden;
+}
+.hero p{
+  font-size:1.3rem;
+  color:#7a4969;
+  opacity:0;
+  animation: fadeIn 3s forwards 1s;
+}
+@keyframes fadeIn{
+  from{opacity:0; transform:translateY(20px);}
+  to{opacity:1; transform:translateY(0);}
+}
+
+/* 3D Birthday Text */
+.birthday-text{
+  font-size:3rem;
+  font-weight:900;
+  background: linear-gradient(45deg,#ff77a0,#ff4d85,#ff6699);
+  -webkit-background-clip:text;
+  -webkit-text-fill-color:transparent;
+  text-shadow: 0 0 8px #ff4d85,0 0 15px #ff6699;
+  animation: floatText 4s ease-in-out infinite alternate, rotateText 6s linear infinite;
+  margin-top:40px;
+  display:inline-block;
+  position:relative;
+  z-index:1;
+}
+@keyframes floatText{
+  0%{transform:translateY(0) rotateX(0deg) rotateY(0deg);}
+  50%{transform:translateY(-15px) rotateX(3deg) rotateY(3deg);}
+  100%{transform:translateY(0) rotateX(0deg) rotateY(0deg);}
+}
+@keyframes rotateText{
+  0%{transform:rotateY(0deg);}
+  50%{transform:rotateY(10deg);}
+  100%{transform:rotateY(0deg);}
+}
+
+/* Sparkles */
+.sparkle{
+  position:absolute;
+  width:6px;
+  height:6px;
+  background:#fff;
+  border-radius:50%;
+  opacity:0.8;
+  pointer-events:none;
+  animation: sparkleAnim 1.5s infinite alternate;
+}
+@keyframes sparkleAnim{
+  0%{transform:scale(0.5); opacity:0.3;}
+  50%{transform:scale(1.2); opacity:1;}
+  100%{transform:scale(0.5); opacity:0.3;}
+}
+
+/* Message Card */
+.message-card{
+  background-color: rgba(255,240,246,0.9);
+  border-radius:25px;
+  box-shadow:0 8px 20px rgba(255,182,193,0.4);
+  padding:40px;
+  max-width:700px;
+  margin:60px auto;
+  text-align:center;
+  animation: fadeIn 2.5s ease forwards;
+}
+.message-card h2{ color:#d63384; font-weight:600; margin-bottom:15px; }
+.message-card p{ font-size:1.2rem; line-height:1.8; color:#63354a; }
+
+/* Button */
+.btn-pink{
+  background-color:#ff99b8;
+  color:white;
+  border:none;
+  padding:10px 25px;
+  border-radius:30px;
+  transition:0.3s;
+  font-size:1.1rem;
+  cursor:pointer;
+}
+.btn-pink:hover{
+  background-color:#ff7fa3;
+  transform:scale(1.07);
+  box-shadow:0 0 20px rgba(255,182,193,0.7);
+}
+
+/* Footer */
+footer{
+  text-align:center;
+  padding:25px;
+  background-color: rgba(255,214,232,0.85);
+  color:#5a3d55;
+  margin-top:50px;
+  font-size:1rem;
+}
+
+/* Rising animation */
+@keyframes rise{ to { transform: translateY(-110vh); opacity:0; } }
+</style>
+</head>
+<body>
+
+<!-- Floating Hearts -->
+<div class="heart" style="left:10%; animation-delay:0s"></div>
+<div class="heart" style="left:30%; animation-delay:2s"></div>
+<div class="heart" style="left:50%; animation-delay:4s; background-color: rgba(255,182,193,0.8)"></div>
+<div class="heart" style="left:70%; animation-delay:1s; background-color: rgba(255,130,171,0.8)"></div>
+<div class="heart" style="left:85%; animation-delay:3s; background-color: rgba(255,160,190,0.8)"></div>
+
+<!-- Hero Section -->
+<section class="hero">
+  <h1 class="h1-glow">💖 Happy Birthday, My Love 💖</h1>
+  <p>Every heartbeat whispers your name... Today and always, you are my sweetest gift 🎀</p>
+  <div class="birthday-text">My Love <span class="heart-emoji">💖</span></div>
+</section>
+
+<!-- Message Section -->
+<div class="container">
+  <div class="message-card">
+    <h2>💌 A Love Note for You 💌</h2>
+    <p>
+      My dearest, on your special day,<br>
+      I just want you to know how deeply you’re loved.<br>
+      You light up my world brighter than any candle.<br>
+      May your year ahead be filled with love, laughter, and endless hugs 💞<br><br>
+      You’re not just my today — you’re all my tomorrows. 🌸
+    </p>
+    <button class="btn-pink mt-3" id="kissBtn">💫 Send a Kiss 💫</button>
+  </div>
+</div>
+
+<footer>
+  <p>Made with endless love 💗 just for you.</p>
+</footer>
+
+<!-- Background Music -->
+<audio id="romanticMusic" loop>
+  <source src="PUT_YOUR_BASE64_AUDIO_HERE" type="audio/mpeg">
+</audio>
+
+<script>
+// Play music muted until user clicks
+const music = document.getElementById("romanticMusic");
+music.volume = 0.7;
+music.muted = true;
+music.play().then(()=>{
+  window.addEventListener("click",()=>{music.muted=false;},{once:true});
+});
+
+// Hearts and confetti
+function releaseHearts(){
+  for(let i=0;i<15;i++){
+    const h=document.createElement("div");
+    h.textContent="💖";
+    h.style.position="fixed";
+    h.style.left=Math.random()*100+"vw";
+    h.style.bottom="-30px";
+    h.style.fontSize=Math.random()*30+20+"px";
+    h.style.animation=`rise ${3+Math.random()*3}s ease-in forwards`;
+    document.body.appendChild(h);
+    setTimeout(()=>h.remove(),6000);
+  }
+}
+function confetti(){
+  for(let i=0;i<40;i++){
+    const conf=document.createElement("div");
+    conf.style.position="fixed";
+    conf.style.width="10px";
+    conf.style.height="10px";
+    conf.style.backgroundColor=["#ff99cc","#ffb6c1","#ffe4e1","#ff69b4","#ffc1cc"][Math.floor(Math.random()*5)];
+    conf.style.left=Math.random()*100+"vw";
+    conf.style.top="-20px";
+    conf.style.opacity=Math.random();
+    conf.style.transform=`rotate(${Math.random()*360}deg)`;
+    conf.style.animation=`fall ${3+Math.random()*2}s linear forwards`;
+    document.body.appendChild(conf);
+    setTimeout(()=>conf.remove(),5000);
+  }
+}
+document.getElementById("kissBtn").addEventListener("click",()=>{
+  confetti();
+  releaseHearts();
+});
+
+// Sparkles around text
+const text=document.querySelector('.birthday-text');
+const sparkleCount=25;
+for(let i=0;i<sparkleCount;i++){
+  const sparkle=document.createElement('div');
+  sparkle.className='sparkle';
+  document.body.appendChild(sparkle);
+  function moveSparkle(){
+    const rect=text.getBoundingClientRect();
+    const x=rect.left+Math.random()*rect.width;
+    const y=rect.top+Math.random()*rect.height;
+    sparkle.style.left=x+'px';
+    sparkle.style.top=y+'px';
+  }
+  moveSparkle();
+  setInterval(moveSparkle,800+Math.random()*1000);
+}
+
+// Falling confetti keyframes
+const style=document.createElement("style");
+style.textContent=`@keyframes fall{ to{ transform: translateY(100vh) rotate(720deg); opacity:0; }}`;
+document.head.appendChild(style);
+</script>
+</body>
+</html>
